@@ -103,7 +103,7 @@ ISET Nabeul – Tunisia
 I'm always interested in collaborating on innovative AI, software engineering and data-driven projects.
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/moulouk-el-fekih-624018214/)
-- 📧 Email: YOUR_EMAIL
+- 📧 Email: elfekih123moulouk@gmail.com
 - 💻 GitHub: [@Moulouk1234](https://github.com/Moulouk1234)
 
 ---
