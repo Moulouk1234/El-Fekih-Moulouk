@@ -1,31 +1,33 @@
 
 <div align="center">
 
-<!-- Replace this path with your uploaded professional photo -->
-<img src="profile.png" width="155" height="155" alt="Moulouk El Fekih" style="border-radius:50%;" />
-
-# Moulouk El Fekih
-
-### AI SOFTWARE ENGINEER · GENERATIVE AI · FULL-STACK DEVELOPMENT
-
-**Building intelligent systems. Engineering real-world applications. Transforming data into decisions.**
+<img src="assets/banner.png" width="100%" alt="Moulouk El Fekih - AI Software Engineer"/>
 
 <br/>
 
-<a href="https://github.com/Moulouk1234">
-  <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />
-</a>
+<img src="profile.png" width="145" alt="Moulouk El Fekih"/>
+
+# Moulouk El Fekih
+
+### AI SOFTWARE ENGINEER | GENERATIVE AI | FULL-STACK DEVELOPMENT
+
+**I build intelligent models, engineer AI-powered applications, and transform data into actionable insights.**
+
+<br/>
+
 <a href="https://www.linkedin.com/in/moulouk-el-fekih-624018214/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:elfekih123moulouk@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Moulouk1234">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Moulouk1234&style=flat-square&color=6C63FF)
-![GitHub followers](https://img.shields.io/github/followers/Moulouk1234?style=flat-square&color=blue)
+<img src="https://komarev.com/ghpvc/?username=Moulouk1234&style=flat-square&color=6C63FF" alt="Profile views"/>
 
 </div>
 
@@ -33,147 +35,115 @@
 
 ## 👩‍💻 About Me
 
-I'm an **AI Software Engineer** holding an Engineering Degree in **Data Engineering and Decision Systems**, with a background in Information Systems Development.
+I'm an **AI Software Engineer** holding an Engineering Degree in **Data Engineering and Decision Systems**, complemented by a background in Information Systems Development.
 
-My engineering approach goes beyond developing machine learning models. I focus on transforming AI capabilities into complete, functional software solutions — from data preparation and model development to application integration, deployment, and performance monitoring.
+What distinguishes my engineering approach is the ability to work across the entire solution lifecycle:
 
-### What I bring to a team
+- **AI Engineering:** Developing Machine Learning, Deep Learning, Computer Vision and NLP models.
+- **Generative AI:** Building LLM-powered applications, RAG pipelines, intelligent agents and AI integrations.
+- **Software Engineering:** Turning AI capabilities into functional web, mobile and backend applications.
+- **Data Engineering & Analytics:** Designing data workflows, predictive models, BI dashboards and KPI monitoring solutions.
+- **Cloud & Automation:** Integrating Azure AI services, document intelligence and automated workflows.
 
-| Domain | What I do |
-|---|---|
-| 🤖 Artificial Intelligence | Machine Learning, Deep Learning, Computer Vision, NLP, LLMs, RAG and AI Agents |
-| 🧠 Generative AI | Prompt Engineering, Agentic AI, LLM Integration, Semantic Search and Intelligent Automation |
-| 💻 Software Engineering | Full-Stack Development, Web & Mobile Applications, Backend Systems and REST APIs |
-| 📊 Data Engineering & BI | ETL Pipelines, Data Processing, Predictive Analytics, Power BI and KPI Dashboards |
-| ☁️ Cloud & Integration | Azure AI Services, Document Intelligence, Workflow Automation and Application Integration |
-
-**My goal:** Build solutions where AI, software engineering and data analytics work together to solve practical business problems.
+I enjoy bridging the gap between AI research and practical software engineering, transforming technical concepts into usable, scalable solutions.
 
 ---
 
 ## ⭐ Featured Projects
 
-A selection of projects demonstrating my work across AI engineering, intelligent applications and data analytics.
+These projects highlight my experience in Artificial Intelligence, Generative AI, software development and data analytics.
 
-### 01 · Intelligent Data Governance & DLP Framework
+### 01. 🛡️ Intelligent Data Governance & DLP Framework
 
-**AI-powered document classification and information protection**
+**Enterprise AI | Document Intelligence | Information Security**
 
-Developed an Azure-native framework to automate document understanding, classify information by department and sensitivity, and help prevent unauthorized data sharing.
+Developed an intelligent framework for automated document classification and information protection.
 
 - Designed a hybrid AI classification approach combining contextual analysis, NLP and LLMs.
-- Integrated document processing, OCR and AI-based information extraction.
-- Developed browser and Outlook integrations for detecting potentially unauthorized sharing.
-- Implemented security policies, event logging and monitoring dashboards.
+- Classified documents according to department and sensitivity level.
+- Integrated document processing, OCR and AI-powered information extraction.
+- Developed browser and Outlook integrations to detect and help prevent unauthorized data sharing.
+- Implemented event logging, security policies and monitoring dashboards.
 
-**Technologies**
+**Technologies:** Azure OpenAI · Azure AI Vision · Document Intelligence · Python · Logic Apps · Azure Functions · PostgreSQL · Grafana
 
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-412991?style=flat)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM%20%26%20NLP-6C63FF?style=flat)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+### 02. 🎙️ VocalBridge — AI-Powered Voice Translation
 
----
+**Generative AI | Speech Processing | Multilingual AI**
 
-### 02 · VocalBridge — AI-Powered Voice Translation
+Developed an end-to-end voice translation pipeline combining speech recognition, neural machine translation and speech synthesis.
 
-**Multilingual speech translation with speaker identity preservation**
+- Integrated Automatic Speech Recognition (ASR) for speech-to-text conversion.
+- Implemented text processing and Neural Machine Translation (NMT).
+- Integrated multilingual Text-to-Speech (TTS) and voice cloning.
+- Focused on preserving speaker identity, emotion and prosody.
 
-Designed an end-to-end AI pipeline that converts spoken content into another language while aiming to preserve the original speaker's identity, emotion and prosody.
+**Technologies:** Python · Whisper · Wav2Vec2 · Coqui XTTS-v2 · Docker · ASR · NMT · TTS
 
-- Speech recognition using ASR models.
-- Text processing and neural machine translation.
-- Multilingual voice synthesis and voice cloning.
-- Integrated the complete ASR → NMT → TTS workflow.
+**Achievement:** Support for six languages: English, French, Spanish, German, Italian and Arabic.
 
-**Technologies**
+### 03. 🧠 Glioma Detection & Grading — AI Mobile Application
 
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat)
-![Wav2Vec2](https://img.shields.io/badge/Wav2Vec2-FFD21E?style=flat)
-![XTTS](https://img.shields.io/badge/Coqui%20XTTS-6C63FF?style=flat)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+**Deep Learning | Medical Computer Vision | Android**
 
-**Project scope:** 6 languages — English, French, Spanish, German, Italian and Arabic.
+Developed an AI-powered mobile solution supporting MRI-based glioma detection and grading.
 
----
-
-### 03 · Glioma Detection & Grading — AI Mobile Application
-
-**Deep learning for medical image analysis**
-
-Developed an AI-powered mobile application supporting MRI-based glioma detection and grading.
-
-- Prepared and processed MRI datasets.
-- Trained and compared deep learning architectures.
+- Prepared and processed medical imaging datasets.
+- Trained and compared CNN, InceptionV3, MobileNet and ResNet architectures.
 - Integrated model inference into an Android application.
-- Used Grad-CAM to provide visual explanations of predictions.
+- Applied Grad-CAM for visual interpretation of model predictions.
 - Developed a complete client-server workflow.
 
-**Technologies**
+**Technologies:** Python · TensorFlow · CNN · MobileNet · Android · TensorFlow Lite · Grad-CAM
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![MobileNet](https://img.shields.io/badge/MobileNet-4285F4?style=flat)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![GradCAM](https://img.shields.io/badge/Explainable%20AI-8A2BE2?style=flat)
+**Reported result:** 96% MobileNet accuracy in project evaluation.
 
-**Reported model result:** 96% MobileNet accuracy in the project evaluation.
-
-Repositories:
+**Repositories:**
 - [Client Application](https://github.com/Moulouk1234/Detection_Gliome_APP_Cote_Client)
 - [Server Application](https://github.com/Moulouk1234/Detection_Gliome_APP_Cote_Serveur)
 
----
+### 04. ♻️ Intelligent Waste Classification
 
-### 04 · Intelligent Waste Classification
+**Computer Vision | Deep Learning | Image Classification**
 
-**Computer Vision & Deep Learning**
+Developed image-classification approaches for automated waste categorization.
 
-Built image-classification solutions for automated waste categorization.
-
-- Explored traditional machine learning and deep learning approaches.
+- Explored traditional Machine Learning and Deep Learning approaches.
 - Applied CNN architectures and transfer learning.
-- Developed YOLO-based image classification experiments.
+- Experimented with YOLO-based image classification.
 - Evaluated model performance using classification metrics.
 
-**Technologies:** Python · TensorFlow · MobileNet · YOLOv11 · Computer Vision
+**Technologies:** Python · TensorFlow · MobileNetV2 · YOLOv11 · Computer Vision
 
 **Reported result:** 92% Top-1 accuracy with YOLOv11-cls.
 
----
+### 05. ⚡ Energy Load Forecasting
 
-### 05 · Energy Load Forecasting
+**Predictive Analytics | Time-Series Forecasting**
 
-**Time-Series Analysis & Predictive Modeling**
+Designed an electricity-demand forecasting solution using historical data and external variables.
 
-Developed a forecasting solution to predict electricity demand using historical and external variables.
-
-- Compared SARIMA, Prophet and LSTM approaches.
+- Compared SARIMA, Prophet and LSTM forecasting approaches.
 - Engineered multivariate time-series features.
-- Evaluated forecasting performance.
+- Evaluated and compared forecasting performance.
 - Selected multivariate LSTM as the best-performing approach.
 
 **Technologies:** Python · Pandas · NumPy · SARIMA · Prophet · LSTM
 
-**Reported MAPE: 4.39%.**
+**Reported result:** 4.39% MAPE.
 
----
+### 06. 📊 Bank Loan Portfolio Analytics
 
-### 06 · Bank Loan Portfolio Analytics
+**Business Intelligence | Financial Analytics | Power BI**
 
-**Business Intelligence & Interactive Dashboards**
-
-Created a Power BI dashboard for loan portfolio analysis and performance monitoring.
+Created an interactive dashboard for loan portfolio analysis and performance monitoring.
 
 - Designed three analytical dashboard views.
 - Developed financial KPIs and interactive filters.
 - Analyzed loan applications and portfolio performance.
-- Presented insights through visual reports.
+- Built visual reports to support data-driven decisions.
 
-**Technologies:** Power BI · Data Analysis · DAX · KPI Design
+**Technologies:** Power BI · DAX · Data Analysis · KPI Design
 
 [Explore Repository](https://github.com/Moulouk1234/Bank_loan_KPI)
 
@@ -182,79 +152,111 @@ Created a Power BI dashboard for loan portfolio analysis and performance monitor
 ## 🚀 More Engineering Projects
 
 <details>
-<summary><b>🤖 Artificial Intelligence & Machine Learning</b></summary>
+<summary><b>🤖 Artificial Intelligence, Machine Learning & Generative AI</b></summary>
 
-### Predictive Multi-Disease Diagnostic System
+### 07. Predictive Multi-Disease Diagnostic System
+
 - Developed predictive models for breast cancer, heart disease, Parkinson's disease and diabetes.
 - Compared Logistic Regression, KNN, SVM and Naive Bayes.
-- Technologies: Python, Scikit-learn, Streamlit.
+- Built an interactive web application for model predictions.
+- **Technologies:** Python, Scikit-learn, Streamlit.
 
-### Semantic Ontology Question Answering with RAG
-- Combined structured knowledge representations with semantic retrieval and LLM-generated answers.
-- Technologies: OWL, RDF, SPARQL, RAG, LLMs.
+### 08. Semantic Ontology Question Answering with RAG
 
-### Natural Language to SQL Generation
-- Explored Transformer-based Seq2Seq models and retrieval-based techniques to generate SQL queries from natural-language questions.
-- Technologies: Python, NLP, Transformers, SQL, RAG.
+- Developed semantic knowledge representations using ontologies.
+- Implemented retrieval to identify relevant contextual information.
+- Combined structured knowledge with LLM-generated answers.
+- **Technologies:** OWL, RDF, SPARQL, RAG, LLMs.
 
-### Sentiment Analysis
+### 09. Natural Language to SQL Generation
+
+- Explored Transformer-based Seq2Seq approaches.
+- Represented database schemas and table relationships.
+- Generated SQL queries from natural-language questions.
+- **Technologies:** Python, NLP, Transformers, Seq2Seq, SQL, RAG.
+
+### 10. Sentiment Analysis
+
 - Developed an NLP-based sentiment classification solution.
-- [Repository](https://github.com/Moulouk1234/Prediction_sentiments)
+- Explored text preprocessing and Machine Learning techniques.
+- **Technologies:** Python, NLP, Machine Learning.
 
-### Graph Neural Network Audio Project
-- Represented audio-related data as graphs and experimented with graph neural networks.
-- Technologies: PyTorch, PyTorch Geometric, DGL.
-- Project dataset: 4,677 graphs.
+[Explore Repository](https://github.com/Moulouk1234/Prediction_sentiments)
 
-</details>
+### 11. Graph Neural Network Audio Project
 
-<details>
-<summary><b>📊 Data Analytics & Business Intelligence</b></summary>
-
-### ADVANS Operational Analytics Dashboard
-- Designed ETL workflows and operational reporting.
-- Developed KPI monitoring and interactive reports.
-- Technologies: Power BI, PowerApps, ETL.
-
-### E-Commerce Revenue & Profitability Dashboard
-- Analyzed revenue, profitability, product categories and regional performance.
-- Technologies: Data Analytics, BI, KPI Reporting.
-
-### Customer & Product Analytics
-- Developed a dashboard for customer and product analysis.
-- [Repository](https://github.com/Moulouk1234/Produit_Client_Tableau_De_Board)
+- Represented audio-related data using graph structures.
+- Experimented with Graph Neural Networks for audio-related prediction.
+- Worked with a dataset containing 4,677 graphs.
+- **Technologies:** Python, PyTorch, PyTorch Geometric, DGL.
 
 </details>
 
 <details>
-<summary><b>💻 Full-Stack & Application Development</b></summary>
+<summary><b>📊 Data Engineering, Analytics & Business Intelligence</b></summary>
 
-### Appointment Booking Application Generation Platform
-- Developed booking-management functionality.
+### 12. ADVANS Operational Analytics Dashboard
+
+- Designed ETL workflows for data extraction and transformation.
+- Developed paginated reports, visualizations and operational alerts.
+- Defined KPIs for operational monitoring and resource optimization.
+- Integrated reporting into PowerApps DigiLAF.
+- **Technologies:** ETL, Power BI, PowerApps, KPI Design.
+
+### 13. E-Commerce Revenue & Profitability Dashboard
+
+- Analyzed sales revenue against business targets.
+- Evaluated product categories and regional performance.
+- Investigated profit margins and business KPIs.
+- **Technologies:** Data Analytics, BI, KPI Reporting.
+
+### 14. Customer & Product Analytics Dashboard
+
+- Developed a dashboard for customer and product data analysis.
+- Created visual insights to support business monitoring.
+- **Technologies:** Data Analytics, Business Intelligence.
+
+[Explore Repository](https://github.com/Moulouk1234/Produit_Client_Tableau_De_Board)
+
+</details>
+
+<details>
+<summary><b>💻 Full-Stack, Web, Mobile & Application Development</b></summary>
+
+### 15. Appointment Booking Application Generation Platform
+
+- Designed a full-stack appointment booking solution.
 - Integrated a Rasa conversational assistant.
 - Connected appointment scheduling with Exchange Calendar.
-- Technologies: Angular, Express.js, Rasa.
+- Supported automated application generation and deployment.
+- **Technologies:** Angular, Express.js, Rasa, NLP.
 
-### Restaurant Management System
-- Implemented restaurant invoicing and supplement management.
-- Developed employee management and scheduling.
-- Created sales and inventory monitoring dashboards.
-- Technologies: Angular, Spring Boot.
+### 16. Restaurant Management System
 
-### Smart Delivery Management & Route Optimization
+- Developed restaurant invoicing and supplement management.
+- Implemented employee management, roles and scheduling.
+- Created dashboards for sales, inventory and KPI monitoring.
+- **Technologies:** Angular, Spring Boot, Database Design.
+
+### 17. Smart Delivery Management & Route Optimization
+
 - Developed a Java desktop application for order and driver management.
 - Implemented Dijkstra's shortest-path algorithm.
-- Technologies: Java, JavaFX, Graph Algorithms.
+- Integrated dispatching based on geolocation and driver availability.
+- **Technologies:** Java, JavaFX, Graph Algorithms, Dijkstra.
 
-### Contact Management Application
-- Developed a contact management application.
-- [Repository](https://github.com/Moulouk1234/Gestion_Contact)
+### 18. Contact Management Application
+
+- Developed an application for managing contact information.
+- **Technologies:** Java / Application Development.
+
+[Explore Repository](https://github.com/Moulouk1234/Gestion_Contact)
 
 </details>
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Expertise
 
 ### Programming Languages
 
@@ -265,7 +267,7 @@ Created a Power BI dashboard for loan portfolio analysis and performance monitor
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-### Artificial Intelligence & Data Science
+### Artificial Intelligence & Machine Learning
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
@@ -277,21 +279,19 @@ Created a Power BI dashboard for loan portfolio analysis and performance monitor
 ### Generative AI & Intelligent Systems
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-6C63FF?style=flat)
-![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=flat)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat)
 ![Rasa](https://img.shields.io/badge/Rasa-5A17EE?style=flat)
+![RAG](https://img.shields.io/badge/RAG-6C63FF?style=flat)
 
-Prompt Engineering · AI Agents · ASR · NMT · TTS · Seq2Seq · NER · Zero-Shot Classification · Graph Neural Networks
+LLMs · Prompt Engineering · AI Agents · Agentic AI · Semantic Search · ASR · NMT · TTS · Seq2Seq · NER · Zero-Shot Classification · GNN
 
 ### Cloud & Integrations
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-412991?style=flat)
-![Logic Apps](https://img.shields.io/badge/Logic%20Apps-0078D4?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-Azure Functions · Document Intelligence · AI Vision · Translator · Blob Storage · REST APIs · Workflow Automation
+Azure Functions · Logic Apps · Document Intelligence · AI Vision · Translator · Blob Storage · REST APIs · Workflow Automation
 
 ### Web & Mobile Development
 
@@ -302,7 +302,7 @@ Azure Functions · Document Intelligence · AI Vision · Translator · Blob Stor
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
 
-### Data, Databases & BI
+### Data Engineering, Databases & BI
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
@@ -311,6 +311,9 @@ Azure Functions · Document Intelligence · AI Vision · Translator · Blob Stor
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+ETL · Data Cleaning · Exploratory Data Analysis · Feature Engineering · Time-Series Forecasting · KPI Design
 
 ---
 
@@ -318,11 +321,13 @@ Azure Functions · Document Intelligence · AI Vision · Translator · Blob Stor
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Moulouk1234&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Moulouk1234&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moulouk1234&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moulouk1234&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Moulouk1234&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Moulouk1234&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -330,21 +335,24 @@ Azure Functions · Document Intelligence · AI Vision · Translator · Blob Stor
 
 ## 🎓 Education
 
-**Engineering Degree in Data Engineering and Decision Systems**  
-ENET'Com — National School of Electronics and Telecommunications of Sfax, Tunisia
+**Engineering Degree in Data Engineering and Decision Systems**
 
-**Bachelor's Degree in Information Systems Development**  
-ISET Nabeul — Higher Institute of Technological Studies of Nabeul, Tunisia
+National School of Electronics and Telecommunications of Sfax (ENET'Com), Tunisia.
+
+**Bachelor's Degree in Information Systems Development**
+
+Higher Institute of Technological Studies of Nabeul (ISET Nabeul), Tunisia.
 
 ---
 
 ## 🏆 Achievements & Activities
 
-- Winner — MindShift Competition.
-- Winner — CodeWarriors Competition.
-- Participant — Problem Solving Hackathon.
-- Former Secretary General — IEEE Student Branch.
-- Active in technical communities, AI learning and collaborative development.
+- 🏆 Winner — MindShift Competition.
+- 🏆 Winner — CodeWarriors Competition.
+- 🧩 Participant — Problem Solving Hackathon.
+- IEEE Student Branch — Former Secretary General.
+- Microsoft Club — Deep Learning Bootcamp.
+- Google Developer Student Clubs — Technical community activities.
 
 ---
 
@@ -356,33 +364,35 @@ ISET Nabeul — Higher Institute of Technological Studies of Nabeul, Tunisia
 
 ---
 
-## 🤝 Open to Opportunities
+## 🤝 Open to Professional Opportunities
 
-I'm interested in opportunities where I can contribute to the design and development of intelligent software solutions.
+I'm interested in opportunities where I can contribute to building intelligent, data-driven software solutions.
 
-**Areas of interest:**
+**Target roles:**
+
 - AI Engineer / Generative AI Engineer
 - AI Integration & AI Agent Engineer
 - Machine Learning Engineer
+- AI Software Engineer
 - Full-Stack Developer
 - Data Analyst / BI Developer
 
-Whether it's developing an intelligent model, building an AI-powered application, engineering a data pipeline or creating an interactive dashboard, I enjoy turning technical ideas into practical solutions.
+Whether it's developing an intelligent model, integrating an AI agent, building a full-stack application or designing a predictive analytics solution, I enjoy turning complex technical ideas into practical results.
 
 <div align="center">
 
 ### Let's build something meaningful together.
 
 <a href="mailto:elfekih123moulouk@gmail.com">
-  <img src="https://img.shields.io/badge/Hire%20Me-Let's%20Talk-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/HIRE%20ME-Let's%20Talk-6C63FF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/moulouk-el-fekih-624018214/">
-  <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/CONNECT%20ON-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-*Turning Data into Insights, AI into Solutions, and Ideas into Applications.*
+**Turning Data into Insights, AI into Solutions, and Ideas into Applications.**
 
 </div>
