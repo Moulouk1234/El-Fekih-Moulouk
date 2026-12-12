@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Moulouk El Fekih - AI Software Engineer"/>
+<img src="banner.png" width="100%" alt="Moulouk El Fekih - AI Software Engineer"/>
 
 <br/>
 
