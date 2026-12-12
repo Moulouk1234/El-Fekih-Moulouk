@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- Replace this path with your uploaded professional photo -->
-<img src="assets/profile.png" width="155" height="155" alt="Moulouk El Fekih" style="border-radius:50%;" />
+<img src="profile.png" width="155" height="155" alt="Moulouk El Fekih" style="border-radius:50%;" />
 
 # Moulouk El Fekih
 
