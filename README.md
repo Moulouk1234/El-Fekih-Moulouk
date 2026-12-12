@@ -61,12 +61,30 @@ I enjoy taking solutions from data preparation and model development through dep
 ![Rasa](https://img.shields.io/badge/Rasa-5A17EE?style=flat)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8A2BE2?style=flat)
 
-ASR · NMT · TTS · Seq2Seq · NER · Zero-Shot Classification · LLM-as-a-Judge · Graph Neural Networks · DGL
+![ASR](https://img.shields.io/badge/ASR-6C63FF?style=flat)
+![NMT](https://img.shields.io/badge/NMT-8A2BE2?style=flat)
+![TTS](https://img.shields.io/badge/TTS-412991?style=flat)
+![Seq2Seq](https://img.shields.io/badge/Seq2Seq-5B4BDB?style=flat)
+![NER](https://img.shields.io/badge/NER-7952B3?style=flat)
+![Zero-Shot](https://img.shields.io/badge/Zero--Shot-6F42C1?style=flat)
+![LLM-as-a-Judge](https://img.shields.io/badge/LLM--as--a--Judge-512DA8?style=flat)
+![GNN](https://img.shields.io/badge/Graph%20Neural%20Networks-483D8B?style=flat)
+![DGL](https://img.shields.io/badge/DGL-6A5ACD?style=flat)
 
 **Cloud, Azure & Integrations**
 
-Azure OpenAI · Azure AI Foundry · Azure AI Document Intelligence · Azure AI Vision · Azure Translator · Azure Functions · Logic Apps · Azure SQL · Cosmos DB · Blob Storage · Outlook Add-ins · Browser Extensions
-
+![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat)
+![Azure AI Foundry](https://img.shields.io/badge/AI%20Foundry-0078D4?style=flat)
+![Document Intelligence](https://img.shields.io/badge/Document%20Intelligence-0089D6?style=flat)
+![Azure AI Vision](https://img.shields.io/badge/AI%20Vision-0078D4?style=flat)
+![Azure Translator](https://img.shields.io/badge/Translator-0089D6?style=flat)
+![Azure Functions](https://img.shields.io/badge/Functions-0078D4?style=flat)
+![Logic Apps](https://img.shields.io/badge/Logic%20Apps-0062AD?style=flat)
+![Azure SQL](https://img.shields.io/badge/Azure%20SQL-0078D4?style=flat)
+![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-005BA1?style=flat)
+![Blob Storage](https://img.shields.io/badge/Blob%20Storage-0078D4?style=flat)
+![Outlook Add-ins](https://img.shields.io/badge/Outlook%20Add--ins-0078D4?style=flat)
+![Browser Extensions](https://img.shields.io/badge/Browser%20Extensions-4285F4?style=flat)
 **Web & Mobile Development**
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
@@ -92,8 +110,13 @@ Azure OpenAI · Azure AI Foundry · Azure AI Document Intelligence · Azure AI V
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-ETL · Data Cleaning · EDA · Feature Engineering · Time-Series Forecasting · KPI Design · CI/CD
-
+![ETL](https://img.shields.io/badge/ETL-6A5ACD?style=flat)
+![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-483D8B?style=flat)
+![EDA](https://img.shields.io/badge/EDA-7952B3?style=flat)
+![Feature Engineering](https://img.shields.io/badge/Feature%20Engineering-512DA8?style=flat)
+![Time Series](https://img.shields.io/badge/Time--Series%20Forecasting-6C63FF?style=flat)
+![KPI Design](https://img.shields.io/badge/KPI%20Design-00796B?style=flat)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2496ED?style=flat)
 ---
 
 ## 🚀 Project Portfolio
